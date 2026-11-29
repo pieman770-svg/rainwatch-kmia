@@ -4,8 +4,8 @@
   "status": "online",
   "error": null,
   "rain_1hr_in": 0.0,
-  "observed_at": "2026-11-28T15:53:00",
-  "fetched_at": "2026-11-28T21:47:08.419684+00:00",
+  "observed_at": "2026-11-28T20:53:00",
+  "fetched_at": "2026-11-29T02:41:30.320355+00:00",
   "source": "https://forecast.weather.gov/data/obhistory/KMIA.html",
   "alerted": false,
   "last_alert_observation": null
