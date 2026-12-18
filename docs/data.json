@@ -3,9 +3,9 @@
   "threshold_in_hr": 0.1,
   "status": "online",
   "error": null,
-  "rain_1hr_in": 0.0,
-  "observed_at": "2026-12-17T17:53:00",
-  "fetched_at": "2026-12-17T23:57:14.401137+00:00",
+  "rain_1hr_in": 0.01,
+  "observed_at": "2026-12-17T22:53:00",
+  "fetched_at": "2026-12-18T05:05:53.352493+00:00",
   "source": "https://forecast.weather.gov/data/obhistory/KMIA.html",
   "alerted": false,
   "last_alert_observation": null
